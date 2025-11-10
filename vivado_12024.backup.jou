@@ -1,0 +1,58 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sat Nov  8 04:23:29 2025
+# Process ID: 12024
+# Current directory: C:/Users/agoss/Laboratoire4_GEI1084
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent17988 C:\Users\agoss\Laboratoire4_GEI1084\Laboratoire4_GEI1084.xpr
+# Log file: C:/Users/agoss/Laboratoire4_GEI1084/vivado.log
+# Journal file: C:/Users/agoss/Laboratoire4_GEI1084\vivado.jou
+# Running On: Fulbert, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 10, Host memory: 16835 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/agoss/Laboratoire4_GEI1084/Laboratoire4_GEI1084.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source tb_fetch.tcl
+close_sim
+launch_simulation
+source tb_fetch.tcl
+current_wave_config {Untitled 2}
+add_wave {{/tb_fetch/UUT/u_pc}} 
+close_sim
+launch_simulation
+source tb_fetch.tcl
+current_wave_config {Untitled 3}
+add_wave {{/tb_fetch/UUT/PC}} 
+current_wave_config {Untitled 3}
+add_wave {{/tb_fetch/UUT/PCPlus4}} 
+current_wave_config {Untitled 3}
+add_wave {{/tb_fetch/UUT/Instr}} 
+relaunch_sim
+close_sim
+launch_simulation
+source tb_fetch.tcl
+current_wave_config {Untitled 4}
+add_wave {{/tb_fetch/UUT/PC}} 
+current_wave_config {Untitled 4}
+add_wave {{/tb_fetch/UUT/PCPlus4}} 
+current_wave_config {Untitled 4}
+add_wave {{/tb_fetch/UUT/PCPlus8}} 
+current_wave_config {Untitled 4}
+add_wave {{/tb_fetch/UUT/Instr}} 
+current_wave_config {Untitled 4}
+add_wave {{/tb_fetch/UUT/CondEx}} 
+relaunch_sim
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/agoss/Laboratoire4_GEI1084/Laboratoire4_GEI1084.srcs/sim_1/new/tb_ARM.vhd w ]
+add_files -fileset sim_1 C:/Users/agoss/Laboratoire4_GEI1084/Laboratoire4_GEI1084.srcs/sim_1/new/tb_ARM.vhd
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_ARM [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+close_sim

@@ -1,0 +1,21 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/new/AdderN.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/sources_1/imports/sources_1/imports/new/ALU32_Flags.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/sources_1/new/ALUDecoder.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/new/reg_en_async.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/new/InstructionMemory32.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/sources_1/new/MainDecoder.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/sources_1/new/ControlUnit.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/sources_1/imports/sources_1/new/RegisterFile.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/sources_1/imports/sources_1/new/Extend.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/sources_1/imports/sources_1/new/Mux2N.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/sources_1/imports/sources_1/new/DataMemory.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/new/Datapath.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/new/FlagsUnit.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/new/ConditionCheck.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sources_1/imports/new/CPU_Core.vhd" \
+"../../../../Laboratoire4_GEI1084.srcs/sim_1/new/tb_ARM.vhd" \
+
+# Do not sort compile order
+nosort
